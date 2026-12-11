@@ -76,7 +76,94 @@ sidebarPanel(
     "2. Oblicz / Calculate",
     class = "btn-calc"
   ),
+  hr(),
 
+  h4(
+    "Jak przygotować dane? / How to prepare the data?"
+  ),
+
+  tags$p(
+    tags$b(
+      "Eksport danych z aplikacji MySkoda / Exporting data from the MySkoda app"
+    ),
+
+    tags$br(),
+
+    "1. Otwórz aplikację MySkoda i przewiń ekran na sam dół.",
+
+    tags$br(),
+
+    "2. Wybierz opcję Driving Data.",
+
+    tags$br(),
+
+    "3. Przewiń ekran do historii przejazdów i wybierz All Trips.",
+
+    tags$br(),
+
+    "4. Ustaw zakres dat, dla którego chcesz wykonać analizę. Maksymalny zakres wynosi jeden rok.",
+
+    tags$br(),
+
+    "5. Zatwierdź wybrany zakres przyciskiem Confirm.",
+
+    tags$br(),
+
+    "6. W prawym górnym rogu wybierz ikonę eksportu i zapisz plik CSV na swoim urządzeniu.",
+
+    tags$br(),
+
+    "7. W kalkulatorze wybierz zapisany plik za pomocą przycisku Browse, a następnie kliknij Oblicz.",
+
+    tags$br(),
+    tags$br(),
+
+    tags$em(
+      "1. Open the MySkoda app and scroll all the way down."
+    ),
+
+    tags$br(),
+
+    tags$em(
+      "2. Select Driving Data."
+    ),
+
+    tags$br(),
+
+    tags$em(
+      "3. Scroll down to the trip history and select All Trips."
+    ),
+
+    tags$br(),
+
+    tags$em(
+      "4. Select the date range you want to analyse. The maximum range is one year."
+    ),
+
+    tags$br(),
+
+    tags$em(
+      "5. Confirm the selected date range by tapping Confirm."
+    ),
+
+    tags$br(),
+
+    tags$em(
+      "6. Use the export icon in the top-right corner to save the CSV file to your device."
+    ),
+
+    tags$br(),
+
+    tags$em(
+      "7. In the calculator, select the saved file using Browse and then click Calculate."
+    )
+  ),
+
+  hr(),
+
+  h4(
+    "Jak interpretować wyniki? / How to interpret the results?"
+  ),
   hr(),
 
   h4(
