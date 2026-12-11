@@ -159,11 +159,7 @@ sidebarPanel(
     )
   ),
 
-  hr(),
 
-  h4(
-    "Jak interpretować wyniki? / How to interpret the results?"
-  ),
   hr(),
 
   h4(
