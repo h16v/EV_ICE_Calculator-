@@ -93,11 +93,11 @@ sidebarPanel(
 
     tags$br(),
 
-    "2. Wybierz opcję Driving Data.",
+    "2. Wybierz opcję: Dane dotyczące jazdy.",
 
     tags$br(),
 
-    "3. Przewiń ekran do historii przejazdów i wybierz All Trips.",
+    "3. Przewiń ekran do historii przejazdów i wybierz: Wszystkie.",
 
     tags$br(),
 
@@ -105,7 +105,7 @@ sidebarPanel(
 
     tags$br(),
 
-    "5. Zatwierdź wybrany zakres przyciskiem Confirm.",
+    "5. Zatwierdź wybrany zakres przyciskiem Potwierdź.",
 
     tags$br(),
 
